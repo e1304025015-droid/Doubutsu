@@ -6,7 +6,6 @@ void setup() {
   board = new Board();
 }
 
-
 void draw() {
   board.draw();
 }
